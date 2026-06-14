@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Promedio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>📚 Calculadora de Promedio</h1>
+
+        <p class="info">
+            <strong>Escala de notas:</strong><br>
+            Nota mínima: <strong>1.0</strong><br>
+            Nota máxima: <strong>7.0</strong><br>
+            Promedio mínimo para aprobar: <strong>4.0</strong>
+        </p>
+
+        <form id="formulario">
+
+            <div class="campo">
+                <label>Nota 1</label>
+                <input type="number" id="nota1" min="1" max="7" step="0.1" placeholder="Entre 1.0 y 7.0" required>
+            </div>
+
+            <div class="campo">
+                <label>Nota 2</label>
+                <input type="number" id="nota2" min="1" max="7" step="0.1" placeholder="Entre 1.0 y 7.0" required>
+            </div>
+
+            <div class="campo">
+                <label>Nota 3</label>
+                <input type="number" id="nota3" min="1" max="7" step="0.1" placeholder="Entre 1.0 y 7.0" required>
+            </div>
+
+            <div class="campo">
+                <label>Nota 4</label>
+                <input type="number" id="nota4" min="1" max="7" step="0.1" placeholder="Entre 1.0 y 7.0" required>
+            </div>
+
+            <button type="submit">Calcular Promedio</button>
+
+        </form>
+
+        <div id="resultado" class="resultado">
+            Esperando cálculo...
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
